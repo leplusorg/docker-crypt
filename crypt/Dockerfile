@@ -21,8 +21,8 @@ RUN apk upgrade --no-cache \
     gnupg=2.4.9-r1 \
     jose=14-r0 \
     openssl=3.5.9-r1 \
-    py3-pip=26.1.2-r0 \
-    python3=3.14.10-r1 \
+    py3-pip=26.1.2-r1 \
+    python3=3.14.10-r2 \
     xmlsec=1.3.11-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
