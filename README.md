@@ -3,11 +3,11 @@
 Multi-platform Docker container with utilities to cipher/decipher/sign data (`gnupg`, `openssl`, `age`, `jose`, `xmlsec`...).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](crypt/Dockerfile)
-[![Docker Build](https://github.com/leplusorg/docker-crypt/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-crypt/actions?query=workflow:"Docker")
+[![Docker Build](https://github.com/leplusorg/docker-crypt/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-crypt/actions?query=workflow:"Docker"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/crypt)](https://hub.docker.com/r/leplusorg/crypt)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/crypt)](https://hub.docker.com/r/leplusorg/crypt)
 [![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-crypt?sort=semver)](https://hub.docker.com/r/leplusorg/crypt)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10083/badge)](https://bestpractices.coreinfrastructure.org/projects/10083)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/10083/badge)](https://www.bestpractices.dev/projects/10083)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-crypt/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-crypt)
 
 ## Example without using the filesystem
