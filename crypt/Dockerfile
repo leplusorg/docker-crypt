@@ -18,7 +18,7 @@ RUN apk upgrade --no-cache \
     curl=8.23.0-r0 \
     fscryptctl=1.3.0-r0 \
     git=2.54.1-r0 \
-    gnupg=2.4.9-r1 \
+    gnupg=2.5.22-r0 \
     jose=14-r0 \
     openssl=3.5.10-r0 \
     py3-pip=26.1.2-r1 \
