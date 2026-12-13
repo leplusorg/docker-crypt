@@ -14,7 +14,7 @@ SHELL ["/bin/ash", "-euo", "pipefail", "-c"]
 RUN apk upgrade --no-cache \
     && apk add --no-cache \
     age=1.3.2-r1 \
-    coreutils=9.11-r0 \
+    coreutils=9.11-r3 \
     curl=8.23.0-r0 \
     fscryptctl=1.3.0-r0 \
     git=2.54.1-r0 \
