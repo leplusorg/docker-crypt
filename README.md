@@ -73,7 +73,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Verify a signature
-        uses: leplusorg/docker-crypt@v3.25.0
+        uses: leplusorg/docker-crypt@bdbdc9843cf1fad5bc4e697d379d36d029533796 # v3.25.0
         with:
           args: openssl dgst -sha256 -verify public.pem -signature input.sig input.txt
 ```
@@ -94,7 +94,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Verify a signature
-  uses: leplusorg/docker-crypt@v3.25.0
+  uses: leplusorg/docker-crypt@bdbdc9843cf1fad5bc4e697d379d36d029533796 # v3.25.0
   with:
     network: default
     args: openssl dgst -sha256 -verify public.pem -signature input.sig input.txt
@@ -117,15 +117,16 @@ can keep the token out of reach in either of these ways:
 
 ### Choosing the version
 
-The action runs the `leplusorg/crypt` image matching the release you pin it
-to: `leplusorg/docker-crypt@v3.25.0` runs image `leplusorg/crypt:3.25.0`. The
+The action runs the `leplusorg/crypt` image matching the release you pin it to:
+`leplusorg/docker-crypt@v3.25.0` runs image `leplusorg/crypt:3.25.0`. The
 action reads the version from its own code (the base image version in
-[`crypt/Dockerfile`](crypt/Dockerfile), which is also what names each
-release), so pinning to the release's full commit SHA works the same way and
-is the safest option, since a SHA cannot be moved like a tag can:
+[`crypt/Dockerfile`](crypt/Dockerfile), which is also what names each release),
+so pinning to the release's full commit SHA works the same way and is the
+safest option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-crypt@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-crypt@bdbdc9843cf1fad5bc4e697d379d36d029533796 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
